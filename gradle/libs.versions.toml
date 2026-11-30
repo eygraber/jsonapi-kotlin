@@ -5,9 +5,9 @@ android-sdk-compile = "34"
 android-sdk-target = "34"
 android-sdk-min = "21"
 
-conventions = "0.0.105"
+conventions = "0.0.106"
 
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 dokka = "2.3.0"
 
